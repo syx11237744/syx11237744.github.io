@@ -1,1129 +1,224 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=2">
-<meta name="theme-color" content="#222">
-<meta name="generator" content="Hexo 7.3.0">
-  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-next.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next.png">
-  <link rel="mask-icon" href="/images/logo.svg" color="#222">
-
-<link rel="stylesheet" href="/css/main.css">
-
-
-<link rel="stylesheet" href="/lib/font-awesome/css/all.min.css">
-
-<script id="hexo-configurations">
-    var NexT = window.NexT || {};
-    var CONFIG = {"hostname":"example.com","root":"/","scheme":"Gemini","version":"7.8.0","exturl":false,"sidebar":{"position":"left","display":"post","padding":18,"offset":12,"onmobile":false},"copycode":{"enable":false,"show_result":false,"style":null},"back2top":{"enable":true,"sidebar":false,"scrollpercent":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"fancybox":false,"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"algolia":{"hits":{"per_page":10},"labels":{"input_placeholder":"Search for Posts","hits_empty":"We didn't find any results for the search: ${query}","hits_stats":"${hits} results found in ${time} ms"}},"localsearch":{"enable":false,"trigger":"auto","top_n_per_article":1,"unescape":false,"preload":false},"motion":{"enable":true,"async":false,"transition":{"post_block":"fadeIn","post_header":"slideDownIn","post_body":"slideDownIn","coll_header":"slideLeftIn","sidebar":"slideUpIn"}},"path":"search.xml"};
-  </script>
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Yuanxu Sun — machine learning researcher at Tsinghua University.">
+  <meta name="theme-color" content="#ffffff">
   <meta property="og:type" content="website">
-<meta property="og:title" content="Xuu&#39;s Blog">
-<meta property="og:url" content="http://example.com/index.html">
-<meta property="og:site_name" content="Xuu&#39;s Blog">
-<meta property="og:locale" content="en_US">
-<meta property="article:author" content="Xuu">
-<meta name="twitter:card" content="summary">
-
-<link rel="canonical" href="http://example.com/">
-
-
-<script id="page-configurations">
-  // https://hexo.io/docs/variables.html
-  CONFIG.page = {
-    sidebar: "",
-    isHome : true,
-    isPost : false,
-    lang   : 'en'
-  };
-</script>
-
-  <title>Xuu's Blog</title>
-  
-
-
-
-
-
-
-  <noscript>
-  <style>
-  .use-motion .brand,
-  .use-motion .menu-item,
-  .sidebar-inner,
-  .use-motion .post-block,
-  .use-motion .pagination,
-  .use-motion .comments,
-  .use-motion .post-header,
-  .use-motion .post-body,
-  .use-motion .collection-header { opacity: initial; }
-
-  .use-motion .site-title,
-  .use-motion .site-subtitle {
-    opacity: initial;
-    top: initial;
-  }
-
-  .use-motion .logo-line-before i { left: initial; }
-  .use-motion .logo-line-after i { right: initial; }
-  </style>
-</noscript>
-
+  <meta property="og:title" content="Yuanxu Sun">
+  <meta property="og:description" content="Machine learning, scientific computing, and intelligent agents.">
+  <meta property="og:url" content="https://www.yuanxusun.xyz/">
+  <link rel="canonical" href="https://www.yuanxusun.xyz/">
+  <link rel="stylesheet" href="assets/site.css">
+  <title>Yuanxu Sun</title>
 </head>
-
-<body itemscope itemtype="http://schema.org/WebPage">
-  <div class="container use-motion">
-    <div class="headband"></div>
-
-    <header class="header" itemscope itemtype="http://schema.org/WPHeader">
-      <div class="header-inner"><div class="site-brand-container">
-  <div class="site-nav-toggle">
-    <div class="toggle" aria-label="Toggle navigation bar">
-      <span class="toggle-line toggle-line-first"></span>
-      <span class="toggle-line toggle-line-middle"></span>
-      <span class="toggle-line toggle-line-last"></span>
-    </div>
-  </div>
-
-  <div class="site-meta">
-
-    <a href="/" class="brand" rel="start">
-      <span class="logo-line-before"><i></i></span>
-      <h1 class="site-title">Xuu's Blog</h1>
-      <span class="logo-line-after"><i></i></span>
-    </a>
-  </div>
-
-  <div class="site-nav-right">
-    <div class="toggle popup-trigger">
-    </div>
-  </div>
-</div>
-
-
-
-
-<nav class="site-nav">
-  <ul id="menu" class="main-menu menu">
-        <li class="menu-item menu-item-home">
-
-    <a href="/" rel="section"><i class="fa fa-home fa-fw"></i>Home</a>
-
-  </li>
-        <li class="menu-item menu-item-archives">
-
-    <a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>Archives</a>
-
-  </li>
-  </ul>
-</nav>
-
-
-
-
-</div>
-    </header>
-
-    
-  <div class="back-to-top">
-    <i class="fa fa-arrow-up"></i>
-    <span>0%</span>
-  </div>
-
-
-    <main class="main">
-      <div class="main-inner">
-        <div class="content-wrap">
-          
-
-          <div class="content index posts-expand">
-            
-      
-  
-  
-  <article itemscope itemtype="http://schema.org/Article" class="post-block" lang="en">
-    <link itemprop="mainEntityOfPage" href="http://example.com/2024/11/11/GitHub-PAT/">
-
-    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
-      <meta itemprop="image" content="/images/avatar.gif">
-      <meta itemprop="name" content="Xuu">
-      <meta itemprop="description" content="">
-    </span>
-
-    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="Xuu's Blog">
-    </span>
-      <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
-          
-            <a href="/2024/11/11/GitHub-PAT/" class="post-title-link" itemprop="url">GitHub PAT</a>
-        </h2>
-
-        <div class="post-meta">
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-calendar"></i>
-              </span>
-              <span class="post-meta-item-text">Posted on</span>
-              
-
-              <time title="Created: 2024-11-11 12:05:02 / Modified: 12:09:28" itemprop="dateCreated datePublished" datetime="2024-11-11T12:05:02+08:00">2024-11-11</time>
-            </span>
-
-          
-
-        </div>
-      </header>
-
-    
-    
-    
-    <div class="post-body" itemprop="articleBody">
-
-      
-          <p>生成github PAT的流程
-          <!--noindex-->
-            <div class="post-button">
-              <a class="btn" href="/2024/11/11/GitHub-PAT/#more" rel="contents">
-                Read more &raquo;
-              </a>
-            </div>
-          <!--/noindex-->
-        
-      
-    </div>
-
-    
-    
-    
-      <footer class="post-footer">
-        <div class="post-eof"></div>
-      </footer>
-  </article>
-  
-  
-  
-
-      
-  
-  
-  <article itemscope itemtype="http://schema.org/Article" class="post-block" lang="en">
-    <link itemprop="mainEntityOfPage" href="http://example.com/2024/10/20/FTP-GUI-Videos/">
-
-    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
-      <meta itemprop="image" content="/images/avatar.gif">
-      <meta itemprop="name" content="Xuu">
-      <meta itemprop="description" content="">
-    </span>
-
-    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="Xuu's Blog">
-    </span>
-      <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
-          
-            <a href="/2024/10/20/FTP-GUI-Videos/" class="post-title-link" itemprop="url">FTP GUI Videos</a>
-        </h2>
-
-        <div class="post-meta">
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-calendar"></i>
-              </span>
-              <span class="post-meta-item-text">Posted on</span>
-              
-
-              <time title="Created: 2024-10-20 15:24:16 / Modified: 15:26:29" itemprop="dateCreated datePublished" datetime="2024-10-20T15:24:16+08:00">2024-10-20</time>
-            </span>
-
-          
-
-        </div>
-      </header>
-
-    
-    
-    
-    <div class="post-body" itemprop="articleBody">
-
-      
-          <p>客户端GUI较为清晰版的视频。
-          <!--noindex-->
-            <div class="post-button">
-              <a class="btn" href="/2024/10/20/FTP-GUI-Videos/#more" rel="contents">
-                Read more &raquo;
-              </a>
-            </div>
-          <!--/noindex-->
-        
-      
-    </div>
-
-    
-    
-    
-      <footer class="post-footer">
-        <div class="post-eof"></div>
-      </footer>
-  </article>
-  
-  
-  
-
-      
-  
-  
-  <article itemscope itemtype="http://schema.org/Article" class="post-block" lang="en">
-    <link itemprop="mainEntityOfPage" href="http://example.com/2024/10/20/Hexo/">
-
-    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
-      <meta itemprop="image" content="/images/avatar.gif">
-      <meta itemprop="name" content="Xuu">
-      <meta itemprop="description" content="">
-    </span>
-
-    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="Xuu's Blog">
-    </span>
-      <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
-          
-            <a href="/2024/10/20/Hexo/" class="post-title-link" itemprop="url">Hexo</a>
-        </h2>
-
-        <div class="post-meta">
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-calendar"></i>
-              </span>
-              <span class="post-meta-item-text">Posted on</span>
-              
-
-              <time title="Created: 2024-10-20 15:17:59 / Modified: 15:21:24" itemprop="dateCreated datePublished" datetime="2024-10-20T15:17:59+08:00">2024-10-20</time>
-            </span>
-
-          
-
-        </div>
-      </header>
-
-    
-    
-    
-    <div class="post-body" itemprop="articleBody">
-
-      
-          <p>过一阵发现想要新建一个帖子的时候，已经把命令忘记了，所以记录一下。
-          <!--noindex-->
-            <div class="post-button">
-              <a class="btn" href="/2024/10/20/Hexo/#more" rel="contents">
-                Read more &raquo;
-              </a>
-            </div>
-          <!--/noindex-->
-        
-      
-    </div>
-
-    
-    
-    
-      <footer class="post-footer">
-        <div class="post-eof"></div>
-      </footer>
-  </article>
-  
-  
-  
-
-      
-  
-  
-  <article itemscope itemtype="http://schema.org/Article" class="post-block" lang="en">
-    <link itemprop="mainEntityOfPage" href="http://example.com/2024/10/03/sftp/">
-
-    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
-      <meta itemprop="image" content="/images/avatar.gif">
-      <meta itemprop="name" content="Xuu">
-      <meta itemprop="description" content="">
-    </span>
-
-    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="Xuu's Blog">
-    </span>
-      <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
-          
-            <a href="/2024/10/03/sftp/" class="post-title-link" itemprop="url">sftp</a>
-        </h2>
-
-        <div class="post-meta">
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-calendar"></i>
-              </span>
-              <span class="post-meta-item-text">Posted on</span>
-              
-
-              <time title="Created: 2024-10-03 21:25:56 / Modified: 21:33:56" itemprop="dateCreated datePublished" datetime="2024-10-03T21:25:56+08:00">2024-10-03</time>
-            </span>
-
-          
-
-        </div>
-      </header>
-
-    
-    
-    
-    <div class="post-body" itemprop="articleBody">
-
-      
-          <p>vscode的一个插件，每次我的代码有更新的时候，就需要重写scp，但是使用这个插件之后就不需要我自己手动的去scp了，每当我修改的时候就自动上传过去。
-          <!--noindex-->
-            <div class="post-button">
-              <a class="btn" href="/2024/10/03/sftp/#more" rel="contents">
-                Read more &raquo;
-              </a>
-            </div>
-          <!--/noindex-->
-        
-      
-    </div>
-
-    
-    
-    
-      <footer class="post-footer">
-        <div class="post-eof"></div>
-      </footer>
-  </article>
-  
-  
-  
-
-      
-  
-  
-  <article itemscope itemtype="http://schema.org/Article" class="post-block" lang="en">
-    <link itemprop="mainEntityOfPage" href="http://example.com/2024/10/03/RL/">
-
-    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
-      <meta itemprop="image" content="/images/avatar.gif">
-      <meta itemprop="name" content="Xuu">
-      <meta itemprop="description" content="">
-    </span>
-
-    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="Xuu's Blog">
-    </span>
-      <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
-          
-            <a href="/2024/10/03/RL/" class="post-title-link" itemprop="url">RL学习笔记</a>
-        </h2>
-
-        <div class="post-meta">
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-calendar"></i>
-              </span>
-              <span class="post-meta-item-text">Posted on</span>
-              
-
-              <time title="Created: 2024-10-03 17:50:41 / Modified: 18:03:03" itemprop="dateCreated datePublished" datetime="2024-10-03T17:50:41+08:00">2024-10-03</time>
-            </span>
-
-          
-
-        </div>
-      </header>
-
-    
-    
-    
-    <div class="post-body" itemprop="articleBody">
-
-      
-          <h2 id="markov-decision-process-mdp">Markov Decision Process (MDP)</h2>
-<h3 id="马尔可夫过程">1. 马尔可夫过程</h3>
-<p>通常用元组 <span class="math inline">\(⟨S,P⟩\)</span>
-描述一个马尔可夫过程，其中 <span class="math inline">\(S\)</span>
-为有限数量的状态集合，<span class="math inline">\(P\)</span>
-是状态转移矩阵：</p>
-<p><span class="math display">\[
-P = \begin{bmatrix}
-P(s_1|s_1) &amp; \cdots &amp; P(s_n|s_1) \\
-\vdots &amp; \ddots &amp; \vdots \\
-P(s_1|s_n) &amp; \cdots &amp; P(s_n|s_n)
-\end{bmatrix}
-\]</span></p>
-<p>对于状态转移矩阵，每一行的和都是
-1。直观地理解，每个状态一定会到下一个状态，那么把所有可能到达的状态的概率求和，就为
-1。
-          <!--noindex-->
-            <div class="post-button">
-              <a class="btn" href="/2024/10/03/RL/#more" rel="contents">
-                Read more &raquo;
-              </a>
-            </div>
-          <!--/noindex-->
-        
-      
-    </div>
-
-    
-    
-    
-      <footer class="post-footer">
-        <div class="post-eof"></div>
-      </footer>
-  </article>
-  
-  
-  
-
-      
-  
-  
-  <article itemscope itemtype="http://schema.org/Article" class="post-block" lang="en">
-    <link itemprop="mainEntityOfPage" href="http://example.com/2024/10/03/NLP/">
-
-    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
-      <meta itemprop="image" content="/images/avatar.gif">
-      <meta itemprop="name" content="Xuu">
-      <meta itemprop="description" content="">
-    </span>
-
-    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="Xuu's Blog">
-    </span>
-      <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
-          
-            <a href="/2024/10/03/NLP/" class="post-title-link" itemprop="url">NLP</a>
-        </h2>
-
-        <div class="post-meta">
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-calendar"></i>
-              </span>
-              <span class="post-meta-item-text">Posted on</span>
-              
-
-              <time title="Created: 2024-10-03 17:50:05 / Modified: 18:03:33" itemprop="dateCreated datePublished" datetime="2024-10-03T17:50:05+08:00">2024-10-03</time>
-            </span>
-
-          
-
-        </div>
-      </header>
-
-    
-    
-    
-    <div class="post-body" itemprop="articleBody">
-
-      
-          <h3 id="三类不同的transformer模型">三类不同的Transformer模型：</h3>
-<ul>
-<li>GPT-like(自回归)</li>
-<li>BERT-like（自动编码）</li>
-<li>BART/T5-like（seq2seq）</li>
-</ul>
-<p>要执行微调需要获取一个经过预训练的预言模型，然后使用特定于任务的数据集执行额外的训练，之所以不在最后的任务训练是因为：</p>
-<ul>
-<li><p>利用模型在预训练期间获得的知识</p></li>
-<li><p>避免过拟合
-          <!--noindex-->
-            <div class="post-button">
-              <a class="btn" href="/2024/10/03/NLP/#more" rel="contents">
-                Read more &raquo;
-              </a>
-            </div>
-          <!--/noindex-->
-        
-      
-    </div>
-
-    
-    
-    
-      <footer class="post-footer">
-        <div class="post-eof"></div>
-      </footer>
-  </article>
-  
-  
-  
-
-      
-  
-  
-  <article itemscope itemtype="http://schema.org/Article" class="post-block" lang="en">
-    <link itemprop="mainEntityOfPage" href="http://example.com/2024/10/03/command/">
-
-    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
-      <meta itemprop="image" content="/images/avatar.gif">
-      <meta itemprop="name" content="Xuu">
-      <meta itemprop="description" content="">
-    </span>
-
-    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="Xuu's Blog">
-    </span>
-      <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
-          
-            <a href="/2024/10/03/command/" class="post-title-link" itemprop="url">常见命令</a>
-        </h2>
-
-        <div class="post-meta">
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-calendar"></i>
-              </span>
-              <span class="post-meta-item-text">Posted on</span>
-
-              <time title="Created: 2024-10-03 17:18:29" itemprop="dateCreated datePublished" datetime="2024-10-03T17:18:29+08:00">2024-10-03</time>
-            </span>
-              <span class="post-meta-item">
-                <span class="post-meta-item-icon">
-                  <i class="far fa-calendar-check"></i>
-                </span>
-                <span class="post-meta-item-text">Edited on</span>
-                <time title="Modified: 2024-11-12 15:47:03" itemprop="dateModified" datetime="2024-11-12T15:47:03+08:00">2024-11-12</time>
-              </span>
-
-          
-
-        </div>
-      </header>
-
-    
-    
-    
-    <div class="post-body" itemprop="articleBody">
-
-      
-          <p>记录了常见的一些命令，包括docker,git,ssh,proxy,scp等。</p>
-<h1 id="docker">docker</h1>
-<h2 id="基础命令">基础命令</h2>
-<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">docker run --gpus all --name LM -it --security-opt seccomp=unconfined -v /home/sunyuanxu/code:/workspace/code -v /raid/sunyuanxu:/workspace/raid nvcr.io/nvidia/pytorch:24.05-py3</span><br><span class="line"></span><br><span class="line">docker start &lt;container_id_or_name&gt;</span><br><span class="line"></span><br><span class="line">docker <span class="built_in">exec</span> -it &lt;container_id_or_name&gt; /bin/bash</span><br></pre></td></tr></table></figure>
-          <!--noindex-->
-            <div class="post-button">
-              <a class="btn" href="/2024/10/03/command/#more" rel="contents">
-                Read more &raquo;
-              </a>
-            </div>
-          <!--/noindex-->
-        
-      
-    </div>
-
-    
-    
-    
-      <footer class="post-footer">
-        <div class="post-eof"></div>
-      </footer>
-  </article>
-  
-  
-  
-
-      
-  
-  
-  <article itemscope itemtype="http://schema.org/Article" class="post-block" lang="en">
-    <link itemprop="mainEntityOfPage" href="http://example.com/2024/07/29/android_studio/">
-
-    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
-      <meta itemprop="image" content="/images/avatar.gif">
-      <meta itemprop="name" content="Xuu">
-      <meta itemprop="description" content="">
-    </span>
-
-    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="Xuu's Blog">
-    </span>
-      <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
-          
-            <a href="/2024/07/29/android_studio/" class="post-title-link" itemprop="url">Android Studio介绍</a>
-        </h2>
-
-        <div class="post-meta">
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-calendar"></i>
-              </span>
-              <span class="post-meta-item-text">Posted on</span>
-
-              <time title="Created: 2024-07-29 11:12:04" itemprop="dateCreated datePublished" datetime="2024-07-29T11:12:04+08:00">2024-07-29</time>
-            </span>
-              <span class="post-meta-item">
-                <span class="post-meta-item-icon">
-                  <i class="far fa-calendar-check"></i>
-                </span>
-                <span class="post-meta-item-text">Edited on</span>
-                <time title="Modified: 2024-10-03 21:35:28" itemprop="dateModified" datetime="2024-10-03T21:35:28+08:00">2024-10-03</time>
-              </span>
-
-          
-
-        </div>
-      </header>
-
-    
-    
-    
-    <div class="post-body" itemprop="articleBody">
-
-      
-          <p>此文章是暑陪的时候写的，但是实际上就是参考官网的教程copy了一份。
-          <!--noindex-->
-            <div class="post-button">
-              <a class="btn" href="/2024/07/29/android_studio/#more" rel="contents">
-                Read more &raquo;
-              </a>
-            </div>
-          <!--/noindex-->
-        
-      
-    </div>
-
-    
-    
-    
-      <footer class="post-footer">
-        <div class="post-eof"></div>
-      </footer>
-  </article>
-  
-  
-  
-
-      
-  
-  
-  <article itemscope itemtype="http://schema.org/Article" class="post-block" lang="en">
-    <link itemprop="mainEntityOfPage" href="http://example.com/2024/07/20/android/">
-
-    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
-      <meta itemprop="image" content="/images/avatar.gif">
-      <meta itemprop="name" content="Xuu">
-      <meta itemprop="description" content="">
-    </span>
-
-    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="Xuu's Blog">
-    </span>
-      <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
-          
-            <a href="/2024/07/20/android/" class="post-title-link" itemprop="url">Android介绍</a>
-        </h2>
-
-        <div class="post-meta">
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-calendar"></i>
-              </span>
-              <span class="post-meta-item-text">Posted on</span>
-
-              <time title="Created: 2024-07-20 20:40:52" itemprop="dateCreated datePublished" datetime="2024-07-20T20:40:52+08:00">2024-07-20</time>
-            </span>
-              <span class="post-meta-item">
-                <span class="post-meta-item-icon">
-                  <i class="far fa-calendar-check"></i>
-                </span>
-                <span class="post-meta-item-text">Edited on</span>
-                <time title="Modified: 2024-10-03 21:22:13" itemprop="dateModified" datetime="2024-10-03T21:22:13+08:00">2024-10-03</time>
-              </span>
-
-          
-
-        </div>
-      </header>
-
-    
-    
-    
-    <div class="post-body" itemprop="articleBody">
-
-      
-          <p>此文章是暑陪的时候写的，但是实际上就是参考官网的教程copy了一份。
-          <!--noindex-->
-            <div class="post-button">
-              <a class="btn" href="/2024/07/20/android/#more" rel="contents">
-                Read more &raquo;
-              </a>
-            </div>
-          <!--/noindex-->
-        
-      
-    </div>
-
-    
-    
-    
-      <footer class="post-footer">
-        <div class="post-eof"></div>
-      </footer>
-  </article>
-  
-  
-  
-
-      
-  
-  
-  <article itemscope itemtype="http://schema.org/Article" class="post-block" lang="en">
-    <link itemprop="mainEntityOfPage" href="http://example.com/2024/07/18/kotlin/">
-
-    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
-      <meta itemprop="image" content="/images/avatar.gif">
-      <meta itemprop="name" content="Xuu">
-      <meta itemprop="description" content="">
-    </span>
-
-    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="Xuu's Blog">
-    </span>
-      <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
-          
-            <a href="/2024/07/18/kotlin/" class="post-title-link" itemprop="url">Kotlin 介绍</a>
-        </h2>
-
-        <div class="post-meta">
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-calendar"></i>
-              </span>
-              <span class="post-meta-item-text">Posted on</span>
-
-              <time title="Created: 2024-07-18 20:58:51" itemprop="dateCreated datePublished" datetime="2024-07-18T20:58:51+08:00">2024-07-18</time>
-            </span>
-              <span class="post-meta-item">
-                <span class="post-meta-item-icon">
-                  <i class="far fa-calendar-check"></i>
-                </span>
-                <span class="post-meta-item-text">Edited on</span>
-                <time title="Modified: 2025-01-12 12:25:38" itemprop="dateModified" datetime="2025-01-12T12:25:38+08:00">2025-01-12</time>
-              </span>
-
-          
-
-        </div>
-      </header>
-
-    
-    
-    
-    <div class="post-body" itemprop="articleBody">
-
-      
-          <p>此文章是暑培的时候写的，但是实际上就是参考官网的教程copy了一份。
-          <!--noindex-->
-            <div class="post-button">
-              <a class="btn" href="/2024/07/18/kotlin/#more" rel="contents">
-                Read more &raquo;
-              </a>
-            </div>
-          <!--/noindex-->
-        
-      
-    </div>
-
-    
-    
-    
-      <footer class="post-footer">
-        <div class="post-eof"></div>
-      </footer>
-  </article>
-  
-  
-  
-
-
-  
-
-
-
-          </div>
-          
-
-<script>
-  window.addEventListener('tabs:register', () => {
-    let { activeClass } = CONFIG.comments;
-    if (CONFIG.comments.storage) {
-      activeClass = localStorage.getItem('comments_active') || activeClass;
-    }
-    if (activeClass) {
-      let activeTab = document.querySelector(`a[href="#comment-${activeClass}"]`);
-      if (activeTab) {
-        activeTab.click();
-      }
-    }
-  });
-  if (CONFIG.comments.storage) {
-    window.addEventListener('tabs:click', event => {
-      if (!event.target.matches('.tabs-comment .tab-content .tab-pane')) return;
-      let commentClass = event.target.classList[1];
-      localStorage.setItem('comments_active', commentClass);
-    });
-  }
-</script>
-
-        </div>
-          
-  
-  <div class="toggle sidebar-toggle">
-    <span class="toggle-line toggle-line-first"></span>
-    <span class="toggle-line toggle-line-middle"></span>
-    <span class="toggle-line toggle-line-last"></span>
-  </div>
-
-  <aside class="sidebar">
-    <div class="sidebar-inner">
-
-      <ul class="sidebar-nav motion-element">
-        <li class="sidebar-nav-toc">
-          Table of Contents
-        </li>
-        <li class="sidebar-nav-overview">
-          Overview
-        </li>
-      </ul>
-
-      <!--noindex-->
-      <div class="post-toc-wrap sidebar-panel">
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <div class="page-shell">
+    <aside class="profile" aria-label="Profile">
+      <div class="portrait">
+        <img src="assets/profile.png" alt="Portrait of Yuanxu Sun">
       </div>
-      <!--/noindex-->
 
-      <div class="site-overview-wrap sidebar-panel">
-        <div class="site-author motion-element" itemprop="author" itemscope itemtype="http://schema.org/Person">
-  <p class="site-author-name" itemprop="name">Xuu</p>
-  <div class="site-description" itemprop="description"></div>
-</div>
-<div class="site-state-wrap motion-element">
-  <nav class="site-state">
-      <div class="site-state-item site-state-posts">
-          <a href="/archives/">
-        
-          <span class="site-state-item-count">10</span>
-          <span class="site-state-item-name">posts</span>
+      <h1>Yuanxu Sun</h1>
+      <p class="name-cn">孙元旭</p>
+      <p class="role">Incoming Master's Student</p>
+      <a class="affiliation" href="https://www.tsinghua.edu.cn/en/" target="_blank" rel="noopener">Tsinghua University</a>
+      <a class="email" href="mailto:sunyuanx22@mails.tsinghua.edu.cn">sunyuanx22@mails.tsinghua.edu.cn</a>
+
+      <nav class="social-links" aria-label="Profile links">
+        <a href="https://github.com/syx11237744" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .7a11.5 11.5 0 0 0-3.64 22.4c.58.1.79-.25.79-.56v-2.24c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.79 2.73 1.27 3.4.97.1-.76.41-1.27.74-1.56-2.58-.29-5.29-1.29-5.29-5.74 0-1.27.45-2.3 1.2-3.12-.12-.29-.52-1.47.11-3.07 0 0 .98-.31 3.16 1.19a10.94 10.94 0 0 1 5.76 0c2.18-1.5 3.16-1.19 3.16-1.19.63 1.6.23 2.78.11 3.07.75.82 1.2 1.85 1.2 3.12 0 4.46-2.72 5.44-5.3 5.73.42.36.79 1.07.79 2.16v3.2c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .7Z"/></svg>
         </a>
-      </div>
-  </nav>
-</div>
+        <a href="mailto:sunyuanx22@mails.tsinghua.edu.cn" aria-label="Email" title="Email">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.8 5.3h18.4c1 0 1.8.8 1.8 1.8v9.8c0 1-.8 1.8-1.8 1.8H2.8c-1 0-1.8-.8-1.8-1.8V7.1c0-1 .8-1.8 1.8-1.8Zm9.2 7.2 8.2-5.6H3.8l8.2 5.6Zm0 2.2L3 8.6v8.3h18V8.6l-9 6.1Z"/></svg>
+        </a>
+      </nav>
 
+    </aside>
 
+    <main id="content">
+      <section id="about">
+        <h2>About Me</h2>
+        <p class="research-note">I build learning systems that move between <span>geometry</span>, <span>scientific discovery</span>, and <span>real-world decisions</span>.</p>
+        <p>
+          I am an incoming master's student at the
+          <a href="https://www.thss.tsinghua.edu.cn/en/" target="_blank" rel="noopener">School of Software</a>,
+          <a href="https://www.tsinghua.edu.cn/en/" target="_blank" rel="noopener">Tsinghua University</a>,
+          advised by <a href="https://ise.thss.tsinghua.edu.cn/~mlong/" target="_blank" rel="noopener">Prof. Mingsheng Long</a>.
+          I received my B.E. from the same school, with a GPA of 3.9/4.0 and a class rank in the top 6%.
+        </p>
+        <p>
+          My research explores machine learning systems that connect representation learning,
+          scientific computing, and intelligent agents. I care about both the ideas behind
+          learning algorithms and the engineering needed to make them reliable and useful.
+        </p>
+        <p>
+          I welcome research discussions and collaborations. Feel free to reach out by
+          <a href="mailto:sunyuanx22@mails.tsinghua.edu.cn">email</a>.
+        </p>
+      </section>
 
-      </div>
+      <section id="interests">
+        <h2>Research Interests</h2>
+        <p>My current interests include:</p>
+        <ul>
+          <li><strong>Scientific Machine Learning:</strong> neural PDE solvers, geometric representations, and efficient learning systems.</li>
+          <li><strong>Video Generation:</strong> generative video models, visual dynamics, and world modeling.</li>
+          <li><strong>Physical AI:</strong> learning systems that perceive, reason about, and interact with the physical world.</li>
+        </ul>
+      </section>
 
-    </div>
-  </aside>
-  <div id="sidebar-dimmer"></div>
+      <section id="news">
+        <h2>News</h2>
+        <ul class="news-list">
+          <li><strong>[Jun. 2026]</strong> Brep2Shape is accepted by <em>ICML 2026</em>.</li>
+          <li><strong>[Dec. 2025]</strong> FlashBias is accepted by <em>NeurIPS 2025</em>.</li>
+          <li><strong>[Sep. 2025]</strong> Completed my internship at JingDong, working on the open-source agent framework OxyGent.</li>
+          <li><strong>[Feb. 2025]</strong> Joined THUML's Neural Solver Library project as a major contributor.</li>
+        </ul>
+      </section>
 
+      <section id="education">
+        <h2>Education</h2>
+        <div class="entry">
+          <div>
+            <strong>M.S. in Software Engineering</strong>, Tsinghua University
+            <p>School of Software · Advisor: Prof. Mingsheng Long</p>
+          </div>
+          <time>2026–2028</time>
+        </div>
+        <div class="entry">
+          <div>
+            <strong>B.E. in Software Engineering</strong>, Tsinghua University
+            <p>GPA: 3.9/4.0 · Rank: Top 6%</p>
+          </div>
+          <time>2022–2026</time>
+        </div>
+      </section>
 
-      </div>
+      <section id="publications">
+        <h2>Publications</h2>
+        <ol class="publication-list">
+          <li>
+            <div class="paper-content">
+              <span class="venue">ICML 2026</span>
+              <h3><a href="https://arxiv.org/abs/2602.07429" target="_blank" rel="noopener">Brep2Shape: Boundary and Shape Representation Alignment via Self-Supervised Transformers</a></h3>
+              <p><strong>Yuanxu Sun*</strong>, Yuezhou Ma*, Haixu Wu#, Guanyang Zeng, Muye Chen, Jianmin Wang, Mingsheng Long#</p>
+              <p class="pub-note"><em>International Conference on Machine Learning, 2026.</em></p>
+              <div class="paper-links">
+                <a href="https://arxiv.org/abs/2602.07429" target="_blank" rel="noopener">arXiv</a>
+                <a href="https://arxiv.org/pdf/2602.07429" target="_blank" rel="noopener">PDF</a>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="paper-content">
+              <span class="venue">Under Review</span>
+              <h3>Feasible Policy Optimization for Safe Reinforcement Learning</h3>
+              <p>Yujie Yang*, <strong>Yuanxu Sun*</strong>, Wenyu Li, Beiyan Jiang, Tao Zhang, Shengbo Eben Li#</p>
+              <p class="pub-note"><em>Under review.</em></p>
+              <div class="paper-links">
+                <span>Public link pending</span>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="paper-content">
+              <span class="venue">NeurIPS 2025</span>
+              <h3><a href="https://arxiv.org/abs/2505.12044" target="_blank" rel="noopener">FlashBias: Fast Computation of Attention with Bias</a></h3>
+              <p>Haixu Wu, Minghao Guo, Yuezhou Ma, <strong>Yuanxu Sun</strong>, Jianmin Wang, Wojciech Matusik, Mingsheng Long#</p>
+              <p class="pub-note"><em>Advances in Neural Information Processing Systems, 2025.</em></p>
+              <div class="paper-links">
+                <a href="https://arxiv.org/abs/2505.12044" target="_blank" rel="noopener">arXiv</a>
+                <a href="https://arxiv.org/pdf/2505.12044" target="_blank" rel="noopener">PDF</a>
+                <a href="https://github.com/thuml/FlashBias" target="_blank" rel="noopener">Code</a>
+              </div>
+            </div>
+          </li>
+        </ol>
+        <p class="author-note">* Equal contribution &nbsp; # Corresponding author</p>
+      </section>
+
+      <section id="projects">
+        <h2>Selected Projects</h2>
+        <ul class="project-list">
+          <li>
+            <h3>
+              <a href="https://github.com/thuml/Neural-Solver-Library" target="_blank" rel="noopener">Neural Solver Library</a>
+              <span class="stars">★ 322</span>
+            </h3>
+            <p>
+              An open-source library for neural PDE solvers. I contributed to the infrastructure,
+              model reproduction, systematic experiments, and performance analysis. I optimized
+              22 underperforming experiments and resolved 19 errors.
+            </p>
+            <a class="tag-link" href="https://github.com/thuml/Neural-Solver-Library" target="_blank" rel="noopener">Code</a>
+          </li>
+          <li>
+            <h3>
+              <a href="https://github.com/jd-opensource/OxyGent" target="_blank" rel="noopener">OxyGent</a>
+              <span class="stars">★ 2k</span>
+            </h3>
+            <p>
+              An open-source multi-agent system framework for complex industrial workflows.
+              As a core developer, I worked on agent design, flow architecture, project management,
+              and the Negotiation Specialist pipeline.
+            </p>
+            <a class="tag-link" href="https://github.com/jd-opensource/OxyGent" target="_blank" rel="noopener">Code</a>
+            <a class="tag-link" href="https://arxiv.org/abs/2604.25602" target="_blank" rel="noopener">Paper</a>
+            <a class="tag-link" href="https://oxygent.jd.com/" target="_blank" rel="noopener">Docs</a>
+          </li>
+        </ul>
+      </section>
+
+      <section id="experience">
+        <h2>Experience</h2>
+        <h3 class="subheading">Research Experience</h3>
+        <div class="experience-item">
+          <strong>THUML, Tsinghua University</strong>
+          <span>Contributor · 2025.02–Present</span>
+          <p>Topics: Scientific machine learning, neural operators, and neural PDE solvers.</p>
+        </div>
+
+        <h3 class="subheading">Industry Experience</h3>
+        <div class="experience-item">
+          <strong>JingDong, Beijing</strong>
+          <span>R&D Intern · 2025.06–2025.09</span>
+          <p>Core developer of OxyGent and the Negotiation Specialist business pipeline.</p>
+        </div>
+      </section>
+
+      <section id="awards">
+        <h2>Honors & Awards</h2>
+        <ul class="award-list">
+          <li><strong>[2025]</strong> Comprehensive Excellence Scholarship</li>
+          <li><strong>[2025]</strong> 3rd Prize (North China Region), National Software Creativity Competition</li>
+          <li><strong>[2024]</strong> Comprehensive Excellence Scholarship</li>
+          <li><strong>[2024]</strong> 1st Prize, Tsinghua University Software Innovation Competition</li>
+          <li><strong>[2024]</strong> Outstanding SAST Member, School of Software</li>
+          <li><strong>[2023]</strong> Academic Excellence Scholarship</li>
+        </ul>
+      </section>
+
+      <section id="skills">
+        <h2>Skills & Service</h2>
+        <ul>
+          <li><strong>Programming:</strong> Python, C++, MATLAB</li>
+          <li><strong>Frameworks & Tools:</strong> PyTorch, Git, LaTeX</li>
+          <li><strong>Languages:</strong> Chinese, English</li>
+          <li><strong>Community:</strong> Class President; Vice President, SAST Competition Department; Tsinghua Red Cross Society.</li>
+        </ul>
+      </section>
+
+      <footer>
+        <p>Last updated: June 2026 · © Yuanxu Sun</p>
+      </footer>
     </main>
-
-    <footer class="footer">
-      <div class="footer-inner">
-        
-
-        
-
-<div class="copyright">
-  
-  &copy; 
-  <span itemprop="copyrightYear">2025</span>
-  <span class="with-love">
-    <i class="fa fa-heart"></i>
-  </span>
-  <span class="author" itemprop="copyrightHolder">Xuu</span>
-</div>
-  <div class="powered-by">Powered by <a href="https://hexo.io/" class="theme-link" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.org/" class="theme-link" rel="noopener" target="_blank">NexT.Gemini</a>
   </div>
 
-        
-
-
-
-
-
-
-
-
-      </div>
-    </footer>
-  </div>
-
-  
-  <script src="/lib/anime.min.js"></script>
-  <script src="/lib/pjax/pjax.min.js"></script>
-  <script src="/lib/velocity/velocity.min.js"></script>
-  <script src="/lib/velocity/velocity.ui.min.js"></script>
-
-<script src="/js/utils.js"></script>
-
-<script src="/js/motion.js"></script>
-
-
-<script src="/js/schemes/pisces.js"></script>
-
-
-<script src="/js/next-boot.js"></script>
-
-  <script>
-var pjax = new Pjax({
-  selectors: [
-    'head title',
-    '#page-configurations',
-    '.content-wrap',
-    '.post-toc-wrap',
-    '.languages',
-    '#pjax'
-  ],
-  switches: {
-    '.post-toc-wrap': Pjax.switches.innerHTML
-  },
-  analytics: false,
-  cacheBust: false,
-  scrollTo : !CONFIG.bookmark.enable
-});
-
-window.addEventListener('pjax:success', () => {
-  document.querySelectorAll('script[data-pjax], script#page-configurations, #pjax script').forEach(element => {
-    var code = element.text || element.textContent || element.innerHTML || '';
-    var parent = element.parentNode;
-    parent.removeChild(element);
-    var script = document.createElement('script');
-    if (element.id) {
-      script.id = element.id;
-    }
-    if (element.className) {
-      script.className = element.className;
-    }
-    if (element.type) {
-      script.type = element.type;
-    }
-    if (element.src) {
-      script.src = element.src;
-      // Force synchronous loading of peripheral JS.
-      script.async = false;
-    }
-    if (element.dataset.pjax !== undefined) {
-      script.dataset.pjax = '';
-    }
-    if (code !== '') {
-      script.appendChild(document.createTextNode(code));
-    }
-    parent.appendChild(script);
-  });
-  NexT.boot.refresh();
-  // Define Motion Sequence & Bootstrap Motion.
-  if (CONFIG.motion.enable) {
-    NexT.motion.integrator
-      .init()
-      .add(NexT.motion.middleWares.subMenu)
-      .add(NexT.motion.middleWares.postList)
-      .bootstrap();
-  }
-  NexT.utils.updateSidebarPosition();
-});
-</script>
-
-
-
-
-  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    <div id="pjax">
-  
-
-  
-      
-
-<script>
-  if (typeof MathJax === 'undefined') {
-    window.MathJax = {
-      loader: {
-          load: ['[tex]/mhchem'],
-        source: {
-          '[tex]/amsCd': '[tex]/amscd',
-          '[tex]/AMScd': '[tex]/amscd'
-        }
-      },
-      tex: {
-        inlineMath: {'[+]': [['$', '$']]},
-          packages: {'[+]': ['mhchem']},
-        tags: 'ams'
-      },
-      options: {
-        renderActions: {
-          findScript: [10, doc => {
-            document.querySelectorAll('script[type^="math/tex"]').forEach(node => {
-              const display = !!node.type.match(/; *mode=display/);
-              const math = new doc.options.MathItem(node.textContent, doc.inputJax[0], display);
-              const text = document.createTextNode('');
-              node.parentNode.replaceChild(text, node);
-              math.start = {node: text, delim: '', n: 0};
-              math.end = {node: text, delim: '', n: 0};
-              doc.math.push(math);
-            });
-          }, '', false],
-          insertedScript: [200, () => {
-            document.querySelectorAll('mjx-container').forEach(node => {
-              let target = node.parentNode;
-              if (target.nodeName.toLowerCase() === 'li') {
-                target.parentNode.classList.add('has-jax');
-              }
-            });
-          }, '', false]
-        }
-      }
-    };
-    (function () {
-      var script = document.createElement('script');
-      script.src = '//cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js';
-      script.defer = true;
-      document.head.appendChild(script);
-    })();
-  } else {
-    MathJax.startup.document.state(0);
-    MathJax.texReset();
-    MathJax.typeset();
-  }
-</script>
-
-    
-
-  
-
-    </div>
+  <script src="assets/site.js"></script>
 </body>
 </html>
